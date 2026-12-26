@@ -13,7 +13,7 @@
 ###
 
 <div align="center">
-  <a href="https://open.spotify.com/user/spotify_kullanici_id_niz_buraya">
+  <a href="https://open.spotify.com/user/31jdafqriif4v7faxhcympq5af5u">
     <img src="https://spotify-recently-played-readme.vercel.app/api?user=31jdafqriif4v7faxhcympq5af5u&count=5&unique=true&theme=dark&background_color=0d1117" alt="Spotify recently played" />
   </a>
 </div>
