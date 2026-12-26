@@ -15,7 +15,6 @@
 <div align="center">
   <a href="https://open.spotify.com/user/31jdafqriif4v7faxhcympq5af5u">
     <img src="https://spotify-recently-played-readme.vercel.app/api?user=31jdafqriif4v7faxhcympq5af5u&count=5&unique=true&theme=dark&background_color=161b22&border_color=1db954&border_radius=8" alt="Spotify recently played" />
-    ![Spotify recently played](https://spotify-recently-played.jeffreyca.workers.dev/svg?user=31jdafqriif4v7faxhcympq5af5u)
   </a>
 </div>
 
